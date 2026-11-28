@@ -1,0 +1,90 @@
+CT01 - consultarQuantidade()
+Original: 0
+Revisado: IllegalArgumentException - Produto não encontrado.
+
+CT02 - consultarQuantidade()
+Original: 10
+Revisado: 10
+
+CT03 - consultarQuantidade()
+Original: 0
+Revisado: IllegalArgumentException - Produto não encontrado.
+
+CT04 - consultarQuantidade()
+Original: 0
+Revisado: IllegalStateException - Erro ao consultar estoque.
+CT05 - Não executado: falha durante leitura.
+
+CT06 - consultarQuantidade()
+Original: ArrayIndexOutOfBoundsException
+Revisado: IllegalStateException - CSV inválido.
+
+CT07 - consultarQuantidade()
+Original: NumberFormatException
+Revisado: IllegalStateException - Erro ao consultar estoque.
+
+CT08 - registrarSaida()
+Quantidade: 5
+Original: true
+Estoque original: A001;10
+Última movimentação original: A001
+Revisado: true
+Estoque revisado: A001;5
+Última movimentação revisada: A001
+Movimentações revisadas: A001;5
+
+CT09 - registrarSaida()
+Quantidade: 15
+Original: false
+Estoque original: A001;10
+Última movimentação original: 
+Revisado: false
+Estoque revisado: A001;10
+Última movimentação revisada: 
+
+CT10 - registrarSaida()
+Quantidade: 5
+Original: false
+Estoque original: A001;10
+Última movimentação original: 
+Revisado: IllegalStateException - Erro ao registrar saída.
+Estoque revisado: A001;10
+Última movimentação revisada: 
+CT11 - Não executado: falha durante escrita.
+
+CT12 - registrarSaida()
+Quantidade: 5
+Original: NumberFormatException
+Estoque original: A001;abc
+Última movimentação original: 
+Revisado: IllegalStateException - Erro ao consultar estoque.
+Estoque revisado: A001;abc
+Última movimentação revisada: 
+
+CT13 - registrarSaida()
+Quantidade: 10
+Original: true
+Estoque original: A001;10
+Última movimentação original: A001
+Revisado: true
+Estoque revisado: A001;0
+Última movimentação revisada: A001
+Movimentações revisadas: A001;10
+
+CT15 - registrarSaida()
+Quantidade: 0
+Original: true
+Estoque original: A001;10
+Última movimentação original: A001
+Revisado: IllegalArgumentException - Quantidade inválida.
+Estoque revisado: A001;10
+Última movimentação revisada: 
+
+CT16 - registrarSaida()
+Quantidade: -5
+Original: true
+Estoque original: A001;10
+Última movimentação original: A001
+Revisado: IllegalArgumentException - Quantidade inválida.
+Estoque revisado: A001;10
+Última movimentação revisada:
